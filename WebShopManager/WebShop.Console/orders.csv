@@ -1,0 +1,16 @@
+﻿OrderNumber;OrderDate;CustomerEmail;CustomerName;City;ProductCode;Quantity;UnitPrice
+ORD001;2026-09-10;anna@email.hu;Kovács Anna;Budapest;P001;2;5990
+ORD001;2026-09-10;anna@email.hu;Kovács Anna;Budapest;P003;1;28990
+ORD002;2026-09-11;bela@email.hu;Nagy Béla;Érd;P002;1;4990
+ORD003;2026-09-12;anna@email.hu;Kovács Anna;Budapest;P005;1;15990
+ORD004;2026-09-13;csilla@email.hu;Tóth Csilla;Szentendre;P004;2;12990
+ORD004;2026-09-13;csilla@email.hu;Tóth Csilla;Szentendre;P008;1;17990
+ORD005;2026-09-14;david@email.hu;Szabó Dávid;Dunakeszi;P006;1;8990
+ORD006;2026-09-15;anna@email.hu;Kovács Anna;Budapest;P007;1;21990
+ORD006;2026-09-15;anna@email.hu;Kovács Anna;Budapest;P009;1;14990
+ORD007;2026-09-16;eszter@email.hu;Kiss Eszter;Budaörs;P010;1;26990
+ORD008;2026-09-17;bela@email.hu;Nagy Béla;Érd;P001;1;5990
+ORD008;2026-09-17;bela@email.hu;Nagy Béla;Érd;P004;1;12990
+ORD009;2026-09-18;ferenc@email.hu;Varga Ferenc;Budapest;P003;2;27990
+ORD010;2026-09-19;gergo@email.hu;Molnár Gergő;Vác;P002;2;4990
+ORD010;2026-09-19;gergo@email.hu;Molnár Gergő;Vác;P005;1;15990
