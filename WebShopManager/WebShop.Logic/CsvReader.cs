@@ -24,7 +24,7 @@ namespace WebShop.Logic
         }
 
       
-        private void ReadProducts(
+        public void ReadProducts(
             string path,
             ImportService service)
         {
@@ -72,7 +72,7 @@ namespace WebShop.Logic
         }
 
        
-        private void ReadOrders(
+       public void ReadOrders(
             string path,
             ImportService service)
         {

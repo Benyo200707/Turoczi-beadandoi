@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.13.35913.81 d17.13
+VisualStudioVersion = 17.13.35913.81
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebShop.WinForms", "WebShop.WinForms\WebShop.WinForms.csproj", "{1FDF26C1-09CA-4421-B9FF-C9CAD975026E}"
 EndProject
@@ -10,6 +10,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebShop.Logic", "WebShop.Logic\WebShop.Logic.csproj", "{E87DEDD3-C56C-4E92-AE6A-A72A5A28163C}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebShop.Console", "WebShop.Console\WebShop.Console.csproj", "{6E75B5B7-893F-4EEC-9FE0-1DC6EF1A664C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebShop.Tests", "WebShop.Tests\WebShop.Tests.csproj", "{8CF73291-C5CD-4528-9686-6F96E75DDB7F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{6E75B5B7-893F-4EEC-9FE0-1DC6EF1A664C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6E75B5B7-893F-4EEC-9FE0-1DC6EF1A664C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6E75B5B7-893F-4EEC-9FE0-1DC6EF1A664C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CF73291-C5CD-4528-9686-6F96E75DDB7F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CF73291-C5CD-4528-9686-6F96E75DDB7F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CF73291-C5CD-4528-9686-6F96E75DDB7F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CF73291-C5CD-4528-9686-6F96E75DDB7F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
