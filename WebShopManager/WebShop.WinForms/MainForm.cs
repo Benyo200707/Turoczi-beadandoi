@@ -1,54 +1,45 @@
 ﻿
 using System;
+using System.Drawing;
 using System.Data;
 using System.Linq;
-using System.Drawing;
 using System.Windows.Forms;
-using System.Collections.Generic;
-using MySql.Data.MySqlClient;
 
 namespace WebShop.WinForms
 {
-    public partial class Form1 : Form
+    public class MainForm : Form
     {
-        private readonly string connectionString =
-            "Server=localhost;Port=3307;Database=webshopdb;Uid=root;Pwd=;";
+        private readonly DatabaseViewForm database =
+            new DatabaseViewForm();
 
-        private readonly DataGridView dataGridView = new DataGridView();
-        private readonly TextBox txtKereses = new TextBox();
+        private readonly DataGridView dataGridView =
+            new DataGridView();
+
+        private readonly TextBox txtKereses =
+            new TextBox();
 
         private DataTable aktualisTabla;
 
-       
-        private readonly Dictionary<string, List<object[]>> cache =
-            new Dictionary<string, List<object[]>>();
-
-        
-        private readonly Dictionary<string, List<(string Nev, Type Tipus)>> cacheOszlopok =
-            new Dictionary<string, List<(string Nev, Type Tipus)>>();
-
-        public Form1()
+        public MainForm()
         {
-            InitializeComponent();
-
             AblakLetrehozasa();
-            TablaBetoltese("Categories");
         }
 
         private void AblakLetrehozasa()
         {
             Text = "WEBSHOP MANAGER";
-            Size = new Size(1100, 700);
-            MinimumSize = new Size(800, 500);
+            Size = new Size(700, 430);
+            MinimumSize = new Size(700, 430);
             StartPosition = FormStartPosition.CenterScreen;
+
 
             TableLayoutPanel foPanel = new TableLayoutPanel();
             foPanel.Dock = DockStyle.Fill;
-            foPanel.RowCount = 4;
             foPanel.ColumnCount = 1;
+            foPanel.RowCount = 4;
 
             foPanel.RowStyles.Add(
-                new RowStyle(SizeType.Absolute, 55));
+                new RowStyle(SizeType.Absolute, 40));
 
             foPanel.RowStyles.Add(
                 new RowStyle(SizeType.Absolute, 55));
@@ -59,10 +50,9 @@ namespace WebShop.WinForms
             foPanel.RowStyles.Add(
                 new RowStyle(SizeType.Absolute, 55));
 
-          
+            
             FlowLayoutPanel gombPanel = new FlowLayoutPanel();
             gombPanel.Dock = DockStyle.Fill;
-            gombPanel.Padding = new Padding(5);
             gombPanel.WrapContents = false;
 
             string[] tablak =
@@ -77,19 +67,19 @@ namespace WebShop.WinForms
             foreach (string tabla in tablak)
             {
                 Button gomb = new Button();
-
                 gomb.Text = tabla;
-                gomb.Width = 180;
-                gomb.Height = 38;
+                gomb.Width = 130;
+                gomb.Height = 35;
 
                 gomb.Click += (s, e) =>
                 {
-                    TablaBetoltese(tabla);
+                    TablaMegjelenitese(tabla);
                 };
 
                 gombPanel.Controls.Add(gomb);
             }
 
+            
             TableLayoutPanel keresesPanel =
                 new TableLayoutPanel();
 
@@ -98,13 +88,12 @@ namespace WebShop.WinForms
             keresesPanel.Padding = new Padding(10);
 
             keresesPanel.ColumnStyles.Add(
-                new ColumnStyle(SizeType.Absolute, 70));
+                new ColumnStyle(SizeType.Absolute, 65));
 
             keresesPanel.ColumnStyles.Add(
                 new ColumnStyle(SizeType.Percent, 100));
 
             Label lblKereses = new Label();
-
             lblKereses.Text = "Kereses:";
             lblKereses.Dock = DockStyle.Fill;
             lblKereses.TextAlign = ContentAlignment.MiddleLeft;
@@ -120,7 +109,6 @@ namespace WebShop.WinForms
             dataGridView.ReadOnly = true;
             dataGridView.AllowUserToAddRows = false;
             dataGridView.AllowUserToDeleteRows = false;
-
             dataGridView.AutoSizeColumnsMode =
                 DataGridViewAutoSizeColumnsMode.Fill;
 
@@ -129,13 +117,12 @@ namespace WebShop.WinForms
 
             dataGridView.MultiSelect = false;
             dataGridView.BackgroundColor = Color.White;
+ 
 
-           
             Panel alsoPanel = new Panel();
             alsoPanel.Dock = DockStyle.Fill;
 
             Button btnKilepes = new Button();
-
             btnKilepes.Text = "Kilepes";
             btnKilepes.Width = 100;
             btnKilepes.Height = 35;
@@ -155,7 +142,6 @@ namespace WebShop.WinForms
                 );
             };
 
-         
             foPanel.Controls.Add(gombPanel, 0, 0);
             foPanel.Controls.Add(keresesPanel, 0, 1);
             foPanel.Controls.Add(dataGridView, 0, 2);
@@ -164,52 +150,22 @@ namespace WebShop.WinForms
             Controls.Add(foPanel);
         }
 
-        
-        private void TablaBetoltese(string tablaNev)
+      
+        private void TablaMegjelenitese(string tablaNev)
         {
-            string[] engedelyezettTablak =
-            {
-                "Categories",
-                "Products",
-                "Customers",
-                "Orders",
-                "OrderItems"
-            };
-
-            if (!engedelyezettTablak.Contains(tablaNev))
-                return;
-
             try
             {
-               
-                if (!cache.ContainsKey(tablaNev))
-                {
-                    AdatokLekerese(tablaNev);
-                }
+                aktualisTabla = database.TablaLekerese(tablaNev);
 
-               
-                DataTable tabla = new DataTable();
-
-                foreach (var oszlop in cacheOszlopok[tablaNev])
-                {
-                    tabla.Columns.Add(oszlop.Nev, oszlop.Tipus);
-                }
-
-                foreach (object[] rekord in cache[tablaNev])
-                {
-                    tabla.Rows.Add(rekord);
-                }
-
-                aktualisTabla = tabla;
-
-                dataGridView.DataSource = aktualisTabla.DefaultView;
+                dataGridView.DataSource =
+                    aktualisTabla.DefaultView;
 
                 txtKereses.Clear();
             }
             catch (Exception ex)
             {
                 MessageBox.Show(
-                    "Hiba az adatok betoltesekor:\n" + ex.Message,
+                    "Hiba az adatok betoltesekor:\n" + ex.ToString(),
                     "Adatbazishiba",
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error
@@ -217,50 +173,7 @@ namespace WebShop.WinForms
             }
         }
 
-       
-        private void AdatokLekerese(string tablaNev)
-        {
-            using (MySqlConnection connection =
-                new MySqlConnection(connectionString))
-            {
-                connection.Open();
-
-                string sql = $"SELECT * FROM `{tablaNev}`";
-
-                using (MySqlCommand command =
-                    new MySqlCommand(sql, connection))
-                using (MySqlDataReader reader = command.ExecuteReader())
-                {
-                    List<object[]> rekordok = new List<object[]>();
-
-                    List<(string Nev, Type Tipus)> oszlopok =
-                        new List<(string Nev, Type Tipus)>();
-
-                    
-                    for (int i = 0; i < reader.FieldCount; i++)
-                    {
-                        oszlopok.Add((
-                            reader.GetName(i),
-                            reader.GetFieldType(i)
-                        ));
-                    }
-
-                   
-                    while (reader.Read())
-                    {
-                        object[] rekord = new object[reader.FieldCount];
-
-                        reader.GetValues(rekord);
-
-                        rekordok.Add(rekord);
-                    }
-
-                    cache[tablaNev] = rekordok;
-                    cacheOszlopok[tablaNev] = oszlopok;
-                }
-            }
-        }
-
+      
         private void Szures()
         {
             if (aktualisTabla == null)
@@ -287,8 +200,16 @@ namespace WebShop.WinForms
                 string.Join(" OR ", feltetelek);
         }
 
-        private void Form1_Load(object sender, EventArgs e)
+        private void InitializeComponent()
         {
+            this.SuspendLayout();
+            // 
+            // MainForm
+            // 
+            this.ClientSize = new System.Drawing.Size(1102, 444);
+            this.Name = "MainForm";
+            this.ResumeLayout(false);
+
         }
     }
 }

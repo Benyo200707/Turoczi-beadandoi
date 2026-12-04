@@ -10,7 +10,7 @@ namespace WebShop.Logic
     public class DatabaseService
     {
         private readonly string connectionString =
-            "Server=localhost;Port=3307;Database=webshopdb;Uid=root;Pwd=;";
+            "Server=localhost;Port=3306;Database=webshopdb;Uid=root;Pwd=;";
 
         public MySqlConnection GetConnection()
         {

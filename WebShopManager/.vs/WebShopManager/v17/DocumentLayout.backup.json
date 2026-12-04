@@ -1,57 +1,57 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E87DEDD3-C56C-4E92-AE6A-A72A5A28163C}|WebShop.Logic\\WebShop.Logic.csproj|c:\\users\\nemben001\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.logic\\csvreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E87DEDD3-C56C-4E92-AE6A-A72A5A28163C}|WebShop.Logic\\WebShop.Logic.csproj|c:\\users\\user\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.logic\\csvreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E87DEDD3-C56C-4E92-AE6A-A72A5A28163C}|WebShop.Logic\\WebShop.Logic.csproj|solutionrelative:webshop.logic\\csvreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CF73291-C5CD-4528-9686-6F96E75DDB7F}|WebShop.Tests\\WebShop.Tests.csproj|c:\\users\\nemben001\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.tests\\validationservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8CF73291-C5CD-4528-9686-6F96E75DDB7F}|WebShop.Tests\\WebShop.Tests.csproj|c:\\users\\user\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.tests\\validationservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8CF73291-C5CD-4528-9686-6F96E75DDB7F}|WebShop.Tests\\WebShop.Tests.csproj|solutionrelative:webshop.tests\\validationservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CF73291-C5CD-4528-9686-6F96E75DDB7F}|WebShop.Tests\\WebShop.Tests.csproj|c:\\users\\nemben001\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.tests\\csvreadertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8CF73291-C5CD-4528-9686-6F96E75DDB7F}|WebShop.Tests\\WebShop.Tests.csproj|c:\\users\\user\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.tests\\csvreadertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8CF73291-C5CD-4528-9686-6F96E75DDB7F}|WebShop.Tests\\WebShop.Tests.csproj|solutionrelative:webshop.tests\\csvreadertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CF73291-C5CD-4528-9686-6F96E75DDB7F}|WebShop.Tests\\WebShop.Tests.csproj|c:\\users\\nemben001\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.tests\\importservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8CF73291-C5CD-4528-9686-6F96E75DDB7F}|WebShop.Tests\\WebShop.Tests.csproj|c:\\users\\user\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.tests\\importservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8CF73291-C5CD-4528-9686-6F96E75DDB7F}|WebShop.Tests\\WebShop.Tests.csproj|solutionrelative:webshop.tests\\importservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6E75B5B7-893F-4EEC-9FE0-1DC6EF1A664C}|WebShop.Console\\WebShop.Console.csproj|c:\\users\\nemben001\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.console\\orders.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{6E75B5B7-893F-4EEC-9FE0-1DC6EF1A664C}|WebShop.Console\\WebShop.Console.csproj|c:\\users\\user\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.console\\orders.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{6E75B5B7-893F-4EEC-9FE0-1DC6EF1A664C}|WebShop.Console\\WebShop.Console.csproj|solutionrelative:webshop.console\\orders.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6E75B5B7-893F-4EEC-9FE0-1DC6EF1A664C}|WebShop.Console\\WebShop.Console.csproj|c:\\users\\nemben001\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.console\\products.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{6E75B5B7-893F-4EEC-9FE0-1DC6EF1A664C}|WebShop.Console\\WebShop.Console.csproj|c:\\users\\user\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.console\\products.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{6E75B5B7-893F-4EEC-9FE0-1DC6EF1A664C}|WebShop.Console\\WebShop.Console.csproj|solutionrelative:webshop.console\\products.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1FDF26C1-09CA-4421-B9FF-C9CAD975026E}|WebShop.WinForms\\WebShop.WinForms.csproj|c:\\users\\nemben001\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.winforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1FDF26C1-09CA-4421-B9FF-C9CAD975026E}|WebShop.WinForms\\WebShop.WinForms.csproj|C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\webshop.winforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1FDF26C1-09CA-4421-B9FF-C9CAD975026E}|WebShop.WinForms\\WebShop.WinForms.csproj|solutionrelative:webshop.winforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1FDF26C1-09CA-4421-B9FF-C9CAD975026E}|WebShop.WinForms\\WebShop.WinForms.csproj|C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\webshop.winforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{1FDF26C1-09CA-4421-B9FF-C9CAD975026E}|WebShop.WinForms\\WebShop.WinForms.csproj|C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\webshop.winforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{1FDF26C1-09CA-4421-B9FF-C9CAD975026E}|WebShop.WinForms\\WebShop.WinForms.csproj|solutionrelative:webshop.winforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8CF73291-C5CD-4528-9686-6F96E75DDB7F}|WebShop.Tests\\WebShop.Tests.csproj|c:\\users\\nemben001\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.tests\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8CF73291-C5CD-4528-9686-6F96E75DDB7F}|WebShop.Tests\\WebShop.Tests.csproj|c:\\users\\user\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.tests\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8CF73291-C5CD-4528-9686-6F96E75DDB7F}|WebShop.Tests\\WebShop.Tests.csproj|solutionrelative:webshop.tests\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1FDF26C1-09CA-4421-B9FF-C9CAD975026E}|WebShop.WinForms\\WebShop.WinForms.csproj|C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\webshop.winforms\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1FDF26C1-09CA-4421-B9FF-C9CAD975026E}|WebShop.WinForms\\WebShop.WinForms.csproj|C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\webshop.winforms\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1FDF26C1-09CA-4421-B9FF-C9CAD975026E}|WebShop.WinForms\\WebShop.WinForms.csproj|solutionrelative:webshop.winforms\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6E75B5B7-893F-4EEC-9FE0-1DC6EF1A664C}|WebShop.Console\\WebShop.Console.csproj|c:\\users\\nemben001\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6E75B5B7-893F-4EEC-9FE0-1DC6EF1A664C}|WebShop.Console\\WebShop.Console.csproj|c:\\users\\user\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6E75B5B7-893F-4EEC-9FE0-1DC6EF1A664C}|WebShop.Console\\WebShop.Console.csproj|solutionrelative:webshop.console\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E87DEDD3-C56C-4E92-AE6A-A72A5A28163C}|WebShop.Logic\\WebShop.Logic.csproj|c:\\users\\nemben001\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.logic\\webshop.logic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{E87DEDD3-C56C-4E92-AE6A-A72A5A28163C}|WebShop.Logic\\WebShop.Logic.csproj|c:\\users\\user\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.logic\\webshop.logic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{E87DEDD3-C56C-4E92-AE6A-A72A5A28163C}|WebShop.Logic\\WebShop.Logic.csproj|solutionrelative:webshop.logic\\webshop.logic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E87DEDD3-C56C-4E92-AE6A-A72A5A28163C}|WebShop.Logic\\WebShop.Logic.csproj|c:\\users\\nemben001\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.logic\\validationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E87DEDD3-C56C-4E92-AE6A-A72A5A28163C}|WebShop.Logic\\WebShop.Logic.csproj|c:\\users\\user\\documents\\turoczi-beadandoi\\webshopmanager\\webshop.logic\\validationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E87DEDD3-C56C-4E92-AE6A-A72A5A28163C}|WebShop.Logic\\WebShop.Logic.csproj|solutionrelative:webshop.logic\\validationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -62,15 +62,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "CsvReader.cs",
-              "DocumentMoniker": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Logic\\CsvReader.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Logic\\CsvReader.cs",
               "RelativeDocumentMoniker": "WebShop.Logic\\CsvReader.cs",
-              "ToolTip": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Logic\\CsvReader.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Logic\\CsvReader.cs",
               "RelativeToolTip": "WebShop.Logic\\CsvReader.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAKUAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -81,129 +85,116 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "ValidationServiceTests.cs",
-              "DocumentMoniker": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\ValidationServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\ValidationServiceTests.cs",
               "RelativeDocumentMoniker": "WebShop.Tests\\ValidationServiceTests.cs",
-              "ToolTip": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\ValidationServiceTests.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\ValidationServiceTests.cs",
               "RelativeToolTip": "WebShop.Tests\\ValidationServiceTests.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T09:26:18.371Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-02T09:26:18.371Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "CsvReaderTests.cs",
-              "DocumentMoniker": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\CsvReaderTests.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\CsvReaderTests.cs",
               "RelativeDocumentMoniker": "WebShop.Tests\\CsvReaderTests.cs",
-              "ToolTip": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\CsvReaderTests.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\CsvReaderTests.cs",
               "RelativeToolTip": "WebShop.Tests\\CsvReaderTests.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAxwBsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T09:25:11.315Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-02T09:25:11.315Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "ImportServiceTests.cs",
-              "DocumentMoniker": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\ImportServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\ImportServiceTests.cs",
               "RelativeDocumentMoniker": "WebShop.Tests\\ImportServiceTests.cs",
-              "ToolTip": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\ImportServiceTests.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\ImportServiceTests.cs",
               "RelativeToolTip": "WebShop.Tests\\ImportServiceTests.cs",
               "ViewState": "AgIAADMAAAAAAAAAAADwv1AAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T09:25:58.07Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-02T09:25:58.07Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "products.csv",
-              "DocumentMoniker": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Console\\products.csv",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Console\\products.csv",
               "RelativeDocumentMoniker": "WebShop.Console\\products.csv",
-              "ToolTip": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Console\\products.csv",
+              "ToolTip": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Console\\products.csv",
               "RelativeToolTip": "WebShop.Console\\products.csv",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
-              "WhenOpened": "2026-12-02T09:43:33.883Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+              "WhenOpened": "2026-12-02T09:43:33.883Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "orders.csv",
-              "DocumentMoniker": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Console\\orders.csv",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Console\\orders.csv",
               "RelativeDocumentMoniker": "WebShop.Console\\orders.csv",
-              "ToolTip": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Console\\orders.csv",
+              "ToolTip": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Console\\orders.csv",
               "RelativeToolTip": "WebShop.Console\\orders.csv",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
-              "WhenOpened": "2026-11-30T10:26:10.046Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T10:26:10.046Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.WinForms\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.WinForms\\Form1.cs",
               "RelativeDocumentMoniker": "WebShop.WinForms\\Form1.cs",
-              "ToolTip": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.WinForms\\Form1.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.WinForms\\Form1.cs",
               "RelativeToolTip": "WebShop.WinForms\\Form1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T09:16:30.109Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T09:16:30.109Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.WinForms\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.WinForms\\Form1.cs",
               "RelativeDocumentMoniker": "WebShop.WinForms\\Form1.cs",
               "ToolTip": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.WinForms\\Form1.cs [Design]",
-              "RelativeToolTip": "WebShop.WinForms\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.WinForms\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T09:10:46.48Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-12-01T09:10:46.48Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "MSTestSettings.cs",
-              "DocumentMoniker": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\MSTestSettings.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\MSTestSettings.cs",
               "RelativeDocumentMoniker": "WebShop.Tests\\MSTestSettings.cs",
-              "ToolTip": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\MSTestSettings.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Tests\\MSTestSettings.cs",
               "RelativeToolTip": "WebShop.Tests\\MSTestSettings.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T07:37:08.55Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T07:37:08.55Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "Form1.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.WinForms\\Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.WinForms\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "WebShop.WinForms\\Form1.Designer.cs",
-              "ToolTip": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.WinForms\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.WinForms\\Form1.Designer.cs",
               "RelativeToolTip": "WebShop.WinForms\\Form1.Designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T09:17:29.658Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-01T09:17:29.658Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Console\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Console\\Program.cs",
               "RelativeDocumentMoniker": "WebShop.Console\\Program.cs",
-              "ToolTip": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Console\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Console\\Program.cs",
               "RelativeToolTip": "WebShop.Console\\Program.cs",
               "ViewState": "AgIAAHMAAAAAAAAAAAAowHUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -213,9 +204,9 @@
               "$type": "Document",
               "DocumentIndex": 11,
               "Title": "WebShop.Logic.csproj",
-              "DocumentMoniker": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Logic\\WebShop.Logic.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Logic\\WebShop.Logic.csproj",
               "RelativeDocumentMoniker": "WebShop.Logic\\WebShop.Logic.csproj",
-              "ToolTip": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Logic\\WebShop.Logic.csproj",
+              "ToolTip": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Logic\\WebShop.Logic.csproj",
               "RelativeToolTip": "WebShop.Logic\\WebShop.Logic.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
@@ -225,9 +216,9 @@
               "$type": "Document",
               "DocumentIndex": 12,
               "Title": "ValidationService.cs",
-              "DocumentMoniker": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Logic\\ValidationService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Logic\\ValidationService.cs",
               "RelativeDocumentMoniker": "WebShop.Logic\\ValidationService.cs",
-              "ToolTip": "C:\\Users\\nemben001\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Logic\\ValidationService.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Turoczi-beadandoi\\WebShopManager\\WebShop.Logic\\ValidationService.cs",
               "RelativeToolTip": "WebShop.Logic\\ValidationService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
